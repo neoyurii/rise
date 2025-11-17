@@ -1,0 +1,3 @@
+[submodule "core/kernel"]
+	path = core/kernel
+	url = https://github.com/neoyurii/shared-kernel-ts
